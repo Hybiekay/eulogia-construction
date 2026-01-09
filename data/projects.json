@@ -1,0 +1,257 @@
+{
+    "projects": [
+        {
+            "id": 1,
+            "slug": "emerald-heights-tower",
+            "title": "Emerald Heights Tower",
+            "category": "Commercial",
+            "description": "A 45-story sustainable commercial tower featuring state-of-the-art green technologies and panoramic city views.",
+            "location": "Downtown Metro",
+            "year": 2023,
+            "duration": "24 months",
+            "size": "850,000 sq ft",
+            "budget": "$120M",
+            "teamSize": "85 professionals",
+            "client": "Global Development Corp",
+            "features": [
+                "LEED Platinum Certified",
+                "Solar Panel Array",
+                "Green Roof System",
+                "Smart Building Technology",
+                "Rainwater Harvesting",
+                "High-Speed Elevators",
+                "Advanced Security Systems"
+            ],
+            "challenges": [
+                "Limited urban space",
+                "Strict environmental regulations",
+                "Complex foundation work"
+            ],
+            "solutions": [
+                "Vertical construction approach",
+                "Sustainable material sourcing",
+                "Advanced BIM modeling"
+            ],
+            "status": "Completed",
+            "gallery": [
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600"
+            ],
+            "gradient": "from-emerald-600 to-teal-500"
+        },
+        {
+            "id": 2,
+            "slug": "teal-waters-residential",
+            "title": "Teal Waters Residential",
+            "category": "Residential",
+            "description": "Luxury waterfront residential complex with sustainable design and premium amenities for modern living.",
+            "location": "Lakeside District",
+            "year": 2022,
+            "duration": "18 months",
+            "size": "120 units",
+            "budget": "$45M",
+            "teamSize": "60 professionals",
+            "client": "Lakeside Properties",
+            "features": [
+                "Waterfront Views",
+                "Community Gardens",
+                "EV Charging Stations",
+                "Smart Home Integration",
+                "Private Marina",
+                "Fitness Center",
+                "Concierge Services"
+            ],
+            "challenges": [
+                "Waterfront regulations",
+                "Soil stabilization",
+                "Preserving natural views"
+            ],
+            "solutions": [
+                "Advanced foundation system",
+                "Native landscaping",
+                "Strategic building placement"
+            ],
+            "status": "Completed",
+            "gallery": [
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600"
+            ],
+            "gradient": "from-teal-500 to-green-400"
+        },
+        {
+            "id": 3,
+            "slug": "green-innovation-campus",
+            "title": "Green Innovation Campus",
+            "category": "Educational",
+            "description": "Sustainable educational campus focused on environmental studies and renewable energy research.",
+            "location": "University District",
+            "year": 2024,
+            "duration": "30 months",
+            "size": "500,000 sq ft",
+            "budget": "$85M",
+            "teamSize": "95 professionals",
+            "client": "University System",
+            "features": [
+                "Net Zero Energy",
+                "Rainwater Harvesting",
+                "Biodiversity Gardens",
+                "Research Labs",
+                "Solar Farm",
+                "Geothermal Heating",
+                "Living Building Challenge"
+            ],
+            "challenges": [
+                "Meeting net-zero targets",
+                "Research facility requirements",
+                "Student safety protocols"
+            ],
+            "solutions": [
+                "Integrated energy systems",
+                "Modular lab design",
+                "Advanced monitoring systems"
+            ],
+            "status": "In Progress",
+            "gallery": [
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600"
+            ],
+            "gradient": "from-green-500 to-emerald-400"
+        },
+        {
+            "id": 4,
+            "slug": "heritage-restoration",
+            "title": "Heritage Restoration",
+            "category": "Renovation",
+            "description": "Historic building restoration preserving architectural heritage while integrating modern amenities.",
+            "location": "Old Town District",
+            "year": 2021,
+            "duration": "14 months",
+            "size": "75,000 sq ft",
+            "budget": "$28M",
+            "teamSize": "45 professionals",
+            "client": "Historical Society",
+            "features": [
+                "Historic Preservation",
+                "Seismic Retrofitting",
+                "Modern HVAC",
+                "Accessibility Upgrades",
+                "Original Material Restoration",
+                "Energy Efficiency Upgrade",
+                "Architectural Detailing"
+            ],
+            "challenges": [
+                "Preserving original materials",
+                "Modern code compliance",
+                "Structural reinforcement"
+            ],
+            "solutions": [
+                "Digital scanning technology",
+                "Custom fabrication",
+                "Hybrid structural systems"
+            ],
+            "status": "Completed",
+            "gallery": [
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600"
+            ],
+            "gradient": "from-emerald-700 to-teal-600"
+        },
+        {
+            "id": 5,
+            "slug": "solar-manufacturing-facility",
+            "title": "Solar Manufacturing Facility",
+            "category": "Industrial",
+            "description": "Advanced manufacturing plant for solar panel production with sustainable construction practices.",
+            "location": "Industrial Zone",
+            "year": 2023,
+            "duration": "20 months",
+            "size": "300,000 sq ft",
+            "budget": "$65M",
+            "teamSize": "75 professionals",
+            "client": "SolarTech Industries",
+            "features": [
+                "Solar Powered",
+                "Waste Recycling System",
+                "Efficient Logistics",
+                "Employee Wellness Centers",
+                "Clean Room Facilities",
+                "Automated Production Lines",
+                "Sustainable Material Handling"
+            ],
+            "challenges": [
+                "Clean room specifications",
+                "Heavy equipment installation",
+                "Sustainable power requirements"
+            ],
+            "solutions": [
+                "Modular clean room design",
+                "Advanced crane systems",
+                "On-site renewable generation"
+            ],
+            "status": "Completed",
+            "gallery": [
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600"
+            ],
+            "gradient": "from-teal-600 to-green-500"
+        },
+        {
+            "id": 6,
+            "slug": "urban-oasis-mixed-use",
+            "title": "Urban Oasis Mixed-Use",
+            "category": "Mixed-Use",
+            "description": "Mixed-use development combining residential, commercial, and green spaces in an urban setting.",
+            "location": "City Center",
+            "year": 2024,
+            "duration": "36 months",
+            "size": "1.2M sq ft",
+            "budget": "$180M",
+            "teamSize": "120 professionals",
+            "client": "Urban Development Group",
+            "features": [
+                "Vertical Gardens",
+                "Community Plaza",
+                "Retail Spaces",
+                "Public Transportation Hub",
+                "Sky Parks",
+                "Mixed-Income Housing",
+                "Cultural Center"
+            ],
+            "challenges": [
+                "Urban density constraints",
+                "Multiple stakeholder coordination",
+                "Infrastructure integration"
+            ],
+            "solutions": [
+                "Multi-phase construction",
+                "Stakeholder management platform",
+                "Infrastructure-first approach"
+            ],
+            "status": "Planning",
+            "gallery": [
+                "/api/placeholder/800/600",
+                "/api/placeholder/800/600"
+            ],
+            "gradient": "from-green-600 to-emerald-500"
+        }
+    ],
+    "stats": {
+        "totalProjects": 156,
+        "completedProjects": 142,
+        "ongoingProjects": 14,
+        "totalValue": "$4.2B",
+        "satisfactionRate": "98.7%",
+        "greenCertified": 89
+    }
+}

@@ -1,0 +1,145 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "GreenGuard Insulation",
+            "category": "Insulation",
+            "description": "Eco-friendly insulation material with superior thermal performance and soundproofing capabilities.",
+            "price": "$2.50/sq ft",
+            "features": [
+                "Energy Efficient",
+                "Fire Resistant",
+                "Moisture Resistant",
+                "Easy Installation"
+            ],
+            "specs": {
+                "rValue": "R-21",
+                "thickness": "6 inches",
+                "coverage": "100 sq ft/roll",
+                "material": "Recycled Fiberglass"
+            },
+            "image": "/api/placeholder/400/300",
+            "gradient": "from-emerald-500 to-teal-500",
+            "popular": true
+        },
+        {
+            "id": 2,
+            "name": "SolarTile Roofing",
+            "category": "Roofing",
+            "description": "Integrated solar roofing tiles that generate clean energy while protecting your home.",
+            "price": "$12.50/tile",
+            "features": [
+                "Solar Generation",
+                "Weather Resistant",
+                "50-year Warranty",
+                "Aesthetic Design"
+            ],
+            "specs": {
+                "power": "60W per tile",
+                "lifespan": "50+ years",
+                "efficiency": "22%",
+                "color": "Charcoal/Black"
+            },
+            "image": "/api/placeholder/400/300",
+            "gradient": "from-teal-500 to-green-500",
+            "popular": true
+        },
+        {
+            "id": 3,
+            "name": "SmartBuild Windows",
+            "category": "Windows",
+            "description": "Energy-efficient smart windows with automatic tinting and integrated sensors.",
+            "price": "$350/window",
+            "features": [
+                "Auto-Tinting",
+                "Thermal Insulation",
+                "UV Protection",
+                "Smart Home Integration"
+            ],
+            "specs": {
+                "uValue": "0.22",
+                "shgc": "0.25",
+                "frame": "Fiberglass Composite",
+                "glass": "Triple Pane"
+            },
+            "image": "/api/placeholder/400/300",
+            "gradient": "from-green-500 to-emerald-500",
+            "popular": false
+        },
+        {
+            "id": 4,
+            "name": "EcoFlow Plumbing System",
+            "category": "Plumbing",
+            "description": "Water-efficient plumbing system with smart leak detection and rainwater recycling.",
+            "price": "$1,800/set",
+            "features": [
+                "Leak Detection",
+                "Water Recycling",
+                "Low Flow",
+                "Smart Monitoring"
+            ],
+            "specs": {
+                "flowRate": "1.5 GPM",
+                "pressure": "45-80 PSI",
+                "material": "PEX/Copper Hybrid",
+                "warranty": "25 years"
+            },
+            "image": "/api/placeholder/400/300",
+            "gradient": "from-emerald-600 to-teal-600",
+            "popular": true
+        },
+        {
+            "id": 5,
+            "name": "BioFloor Sustainable Flooring",
+            "category": "Flooring",
+            "description": "Sustainable bamboo and cork flooring options with exceptional durability.",
+            "price": "$4.75/sq ft",
+            "features": [
+                "Sustainable Materials",
+                "Water Resistant",
+                "Easy Maintenance",
+                "Non-Toxic"
+            ],
+            "specs": {
+                "thickness": "3/4 inch",
+                "hardness": "Janka 1400",
+                "finish": "UV-cured Aluminum Oxide",
+                "installation": "Floating/Tongue & Groove"
+            },
+            "image": "/api/placeholder/400/300",
+            "gradient": "from-teal-600 to-emerald-600",
+            "popular": false
+        },
+        {
+            "id": 6,
+            "name": "AirPure HVAC System",
+            "category": "HVAC",
+            "description": "High-efficiency HVAC system with advanced air purification and smart climate control.",
+            "price": "$4,200/unit",
+            "features": [
+                "HEPA Filtration",
+                "Energy Star Rated",
+                "Zone Control",
+                "Wi-Fi Enabled"
+            ],
+            "specs": {
+                "seer": "26",
+                "capacity": "3-5 tons",
+                "noiseLevel": "55 dB",
+                "filter": "MERV 16"
+            },
+            "image": "/api/placeholder/400/300",
+            "gradient": "from-emerald-400 to-green-400",
+            "popular": true
+        }
+    ],
+    "categories": [
+        "All",
+        "Insulation",
+        "Roofing",
+        "Windows",
+        "Plumbing",
+        "Flooring",
+        "HVAC"
+    ]
+}

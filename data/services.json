@@ -1,0 +1,82 @@
+{
+    "services": [
+        {
+            "id": 1,
+            "title": "Commercial Construction",
+            "description": "State-of-the-art commercial spaces designed for efficiency and aesthetics. We deliver innovative solutions for offices, retail spaces, and commercial complexes.",
+            "icon": "FaBuilding",
+            "gradient": "from-emerald-500 to-teal-500",
+            "features": [
+                "LEED Certification",
+                "Smart Building Integration",
+                "Energy Efficient Design"
+            ],
+            "duration": "12-24 months"
+        },
+        {
+            "id": 2,
+            "title": "Residential Projects",
+            "description": "Custom homes and residential complexes built with precision and attention to detail. We create spaces that reflect your lifestyle and aspirations.",
+            "icon": "FaHome",
+            "gradient": "from-teal-500 to-green-500",
+            "features": [
+                "Custom Design",
+                "Premium Materials",
+                "Smart Home Integration"
+            ],
+            "duration": "6-18 months"
+        },
+        {
+            "id": 3,
+            "title": "Sustainable Building",
+            "description": "Eco-friendly construction methods and materials for a greener future. Our sustainable practices reduce environmental impact while maintaining quality.",
+            "icon": "FaTree",
+            "gradient": "from-green-500 to-emerald-500",
+            "features": [
+                "Solar Integration",
+                "Rainwater Harvesting",
+                "Green Roof Systems"
+            ],
+            "duration": "Custom"
+        },
+        {
+            "id": 4,
+            "title": "Renovation & Remodeling",
+            "description": "Transforming existing spaces with innovative design and craftsmanship. We breathe new life into structures while preserving their character.",
+            "icon": "FaTools",
+            "gradient": "from-emerald-600 to-teal-600",
+            "features": [
+                "Structural Upgrades",
+                "Modernization",
+                "Space Optimization"
+            ],
+            "duration": "3-9 months"
+        },
+        {
+            "id": 5,
+            "title": "Industrial Construction",
+            "description": "Robust industrial facilities built to meet specific operational requirements and safety standards for manufacturing and production.",
+            "icon": "FaIndustry",
+            "gradient": "from-teal-600 to-emerald-600",
+            "features": [
+                "Heavy Duty Structures",
+                "Safety Compliance",
+                "Custom Infrastructure"
+            ],
+            "duration": "18-36 months"
+        },
+        {
+            "id": 6,
+            "title": "Project Management",
+            "description": "Comprehensive project management ensuring timely delivery, budget adherence, and quality control throughout the construction process.",
+            "icon": "FaClipboardCheck",
+            "gradient": "from-emerald-400 to-green-400",
+            "features": [
+                "Timeline Management",
+                "Budget Control",
+                "Quality Assurance"
+            ],
+            "duration": "Project-based"
+        }
+    ]
+}

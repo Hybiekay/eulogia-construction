@@ -1,0 +1,58 @@
+{
+    "whatsapp": {
+        "initialMessage": "Hello Eulogia Construction! I'd like to inquire about your services.",
+        "replyTime": "Typically replies within 15 minutes",
+        "contactOptions": [
+            {
+                "label": "Call Us",
+                "action": "tel"
+            },
+            {
+                "label": "WhatsApp",
+                "action": "whatsapp"
+            },
+            {
+                "label": "Email",
+                "action": "mailto"
+            },
+            {
+                "label": "Schedule",
+                "action": "/contact"
+            }
+        ],
+        "chatPrompt": "Need help? Chat with us!"
+    },
+    "emptyStates": {
+        "noProducts": {
+            "title": "No Products Found",
+            "message": "We're expanding our product range. Check back soon!"
+        },
+        "noProjects": {
+            "title": "No Projects Found",
+            "message": "Try adjusting your search or filters"
+        }
+    },
+    "status": {
+        "completed": "Completed",
+        "inProgress": "In Progress",
+        "planning": "Planning"
+    },
+    "labels": {
+        "location": "Location",
+        "year": "Year",
+        "size": "Size",
+        "duration": "Duration",
+        "budget": "Budget",
+        "teamSize": "Team Size",
+        "client": "Client",
+        "features": "Features",
+        "specifications": "Specifications",
+        "challenges": "Challenges",
+        "solutions": "Our Solutions",
+        "gallery": "Gallery",
+        "photos": "photos",
+        "popular": "Popular",
+        "category": "Category",
+        "price": "Price"
+    }
+}

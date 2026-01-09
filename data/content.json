@@ -1,0 +1,182 @@
+{
+    "site": {
+        "title": "Eulogia Construction",
+        "description": "Building tomorrow's landmarks today with sustainable construction solutions",
+        "tagline": "Est. 1998 • Building Excellence",
+        "phone": "(555) 123-4567",
+        "email": "info@eulogia.com",
+        "address": "123 Construction Ave, City",
+        "copyright": "© 2024 Eulogia Construction. All rights reserved.",
+        "footerNote": "Building permits and regulations vary by location. Consult with local authorities."
+    },
+    "homepage": {
+        "hero": {
+            "companyName": "EULOGIA",
+            "companyType": "CONSTRUCTION",
+            "slogan": "Building sustainable futures through innovative construction solutions and premium materials."
+        },
+        "typewriter": {
+            "sequences": [
+                {
+                    "title": "Vision Statement",
+                    "words": [
+                        {
+                            "text": "Building",
+                            "className": "text-emerald-300"
+                        },
+                        {
+                            "text": "tomorrow's",
+                            "className": "text-emerald-300"
+                        },
+                        {
+                            "text": "landmarks",
+                            "className": "text-emerald-300"
+                        },
+                        {
+                            "text": "today.",
+                            "className": "text-emerald-300"
+                        }
+                    ]
+                },
+                {
+                    "title": "Our Philosophy",
+                    "words": [
+                        {
+                            "text": "Precision",
+                            "className": "text-teal-300"
+                        },
+                        {
+                            "text": "craftsmanship",
+                            "className": "text-teal-300"
+                        },
+                        {
+                            "text": "meets",
+                            "className": "text-teal-300"
+                        },
+                        {
+                            "text": "visionary",
+                            "className": "text-teal-300"
+                        },
+                        {
+                            "text": "design.",
+                            "className": "text-teal-300"
+                        }
+                    ]
+                },
+                {
+                    "title": "Sustainability Commitment",
+                    "words": [
+                        {
+                            "text": "Sustainable",
+                            "className": "text-green-300"
+                        },
+                        {
+                            "text": "construction",
+                            "className": "text-green-300"
+                        },
+                        {
+                            "text": "for",
+                            "className": "text-green-300"
+                        },
+                        {
+                            "text": "a",
+                            "className": "text-green-300"
+                        },
+                        {
+                            "text": "greener",
+                            "className": "text-green-300"
+                        },
+                        {
+                            "text": "future.",
+                            "className": "text-green-300"
+                        }
+                    ]
+                }
+            ],
+            "ctaButton": "Begin Your Project"
+        },
+        "sections": {
+            "services": {
+                "title": "Our Services",
+                "description": "Comprehensive construction solutions tailored to meet your specific needs, delivered with excellence and precision."
+            },
+            "projects": {
+                "title": "Featured Projects",
+                "description": "Discover our latest construction projects showcasing innovation and excellence."
+            },
+            "products": {
+                "title": "Premium Building Materials",
+                "description": "High-quality, sustainable construction materials for every project need."
+            }
+        },
+        "footer": {
+            "quickLinks": [
+                {
+                    "name": "Services",
+                    "href": "#services"
+                },
+                {
+                    "name": "Projects",
+                    "href": "#projects"
+                },
+                {
+                    "name": "Products",
+                    "href": "#products"
+                },
+                {
+                    "name": "About Us",
+                    "href": "#about"
+                }
+            ],
+            "businessHours": [
+                "Monday - Friday: 8AM - 6PM",
+                "Saturday: 9AM - 2PM",
+                "Sunday: Closed"
+            ]
+        }
+    },
+    "projectsPage": {
+        "title": "Our Portfolio",
+        "description": "Explore our diverse portfolio of construction projects that showcase innovation, sustainability, and exceptional craftsmanship.",
+        "cta": {
+            "title": "Ready to Start Your Project?",
+            "description": "Join our list of satisfied clients and experience the Eulogia Construction difference. Let's build something exceptional together.",
+            "buttons": [
+                {
+                    "text": "Start Your Project",
+                    "href": "/contact"
+                },
+                {
+                    "text": "View Our Services",
+                    "href": "/services"
+                }
+            ]
+        },
+        "stats": {
+            "totalProjects": "156",
+            "completed": "142",
+            "ongoing": "14",
+            "totalValue": "$4.2B",
+            "satisfaction": "98.7%",
+            "greenCertified": "89"
+        }
+    },
+    "buttons": {
+        "viewAllProjects": "View All Projects",
+        "viewProjectDetails": "View Project Details",
+        "addToQuote": "Add to Quote",
+        "requestSample": "Request Sample",
+        "downloadCatalog": "Download Catalog",
+        "scheduleConsultation": "Schedule Consultation",
+        "getQuote": "Get Quote",
+        "learnMore": "Learn More",
+        "contactUs": "Contact Us"
+    },
+    "navigation": {
+        "home": "Home",
+        "projects": "Projects",
+        "services": "Services",
+        "products": "Products",
+        "contact": "Contact"
+    }
+}
